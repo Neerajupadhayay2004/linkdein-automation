@@ -1,6 +1,13 @@
 # AI Recruitment & Outreach Automation System
 
 A complete, modular Python automation system that finds relevant job posts on LinkedIn, filters them, extracts recruiter information, customizes your resume using Google Gemini AI, and sends personalized outreach emails via Gmail SMTP.
+<img width="1920" height="1080" alt="Screenshot_2026-07-09_19-24-31" src="https://github.com/user-attachments/assets/3207bc45-4caa-44fd-930e-22e9af9e3e33" />
+<img width="1920" height="1080" alt="Screenshot_2026-07-09_19-25-21" src="https://github.com/user-attachments/assets/d5b18a15-fa75-4b52-a7ed-3734414cf0b5" />
+<img width="722" height="1600" alt="image" src="https://github.com/user-attachments/assets/d0461d5f-ba2e-4be2-8256-8a2fb819616f" />
+<img width="1920" height="1080" alt="Screenshot_2026-07-09_19-25-52" src="https://github.com/user-attachments/assets/88b84db8-d8bb-473a-a620-018801a7e2fe" />
+<img width="1920" height="1080" alt="Screenshot_2026-07-09_19-26-08" src="https://github.com/user-attachments/assets/4eba8d0a-7470-4dd4-a827-81ad9f69dc0b" />
+![Uploading Screenshot_2026-07-09_19-30-01.png…]()
+
 
 ## Features
 
